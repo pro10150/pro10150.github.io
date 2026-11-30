@@ -13,8 +13,11 @@
       { "en": "Handled App Store compliance: age gate, legal acceptance, privacy labels", "th": "จัดการเงื่อนไข App Store เอง: จำกัดอายุ ระบบให้ผู้ใช้ยอมรับข้อตกลง privacy label" }
     ],
     "tags": ["SwiftUI", "Firebase", "Cloud Functions", "Xcode Cloud"],
-    "status": { "type": "pending", "label": { "en": "🎉 Approved · launching 30 Nov 2026", "th": "🎉 ผ่านรีวิวแล้ว · เปิดตัว 30 พ.ย. 2026" }},
-    "link": { "label": "jernie.app ↗", "url": "https://jernie.app" },
+    "status": { "type": "live", "label": { "en": "✅ Live on App Store", "th": "✅ อยู่บน App Store แล้ว" }},
+    "links": [
+      { "label": "App Store ↗", "url": "https://apps.apple.com/app/id6821290206" },
+      { "label": "jernie.app ↗", "url": "https://jernie.app" }
+    ],
     "details": {
       "what": [
         { "en": "A trip planner for friend groups, built because ==plans die in the group chat.== One shared itinerary, one shared budget, and bill splitting where friends confirm with their transfer slip, so nobody has to chase anyone.", "th": "แอปวางแผนทริปสำหรับแก๊งเพื่อน เกิดขึ้นเพราะ==แผนเที่ยวชอบตายในแชทกลุ่ม== มีแผนเที่ยวเดียวที่ทุกคนเห็นตรงกัน งบก้อนเดียว และหารบิลแบบแนบสลิปยืนยัน ไม่ต้องมีใครคอยทวงใคร" },
@@ -32,7 +35,7 @@
           "text": { "en": "1.0 submitted, with the compliance homework done: 18+ age gate, in-app legal acceptance, privacy labels.", "th": "ส่ง 1.0 เข้ารีวิว การบ้านเรื่อง compliance ครบ: จำกัดอายุ 18+ ยอมรับข้อตกลงในแอป และ privacy label" }
         },
         { "when": { "en": "16 Nov 2026", "th": "16 พ.ย. 2026" }, "text": { "en": "Approved by App Review. 🎉", "th": "ผ่าน App Review 🎉" }},
-        { "when": { "en": "30 Nov 2026", "th": "30 พ.ย. 2026" }, "text": { "en": "Launch day.", "th": "วันเปิดตัว" }}
+        { "when": { "en": "30 Nov 2026", "th": "30 พ.ย. 2026" }, "text": { "en": "Live on the App Store. 🚀", "th": "ขึ้น App Store จริงแล้ว 🚀" }}
       ]
     }
   },
